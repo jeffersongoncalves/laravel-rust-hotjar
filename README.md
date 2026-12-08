@@ -2,6 +2,10 @@
 
 # Laravel Rust Hotjar
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-hotjar?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hotjar/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-hotjar/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-hotjar/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-hotjar?style=flat-square)](LICENSE.md)
+
 [Hotjar tracking script](https://www.hotjar.com) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-hotjar](https://github.com/jeffersongoncalves/laravel-hotjar). The settings live in the same `settings` rows (group `hotjar`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
